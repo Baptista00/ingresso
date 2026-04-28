@@ -19,11 +19,9 @@ Aplicação web desenvolvida para simular a compra de ingressos de eventos de fo
 - HTML
 - CSS
 - JavaScript
-- 
+  
 ---
 
-
----
 
 ##  Objetivo
 
